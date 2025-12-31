@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/card_margin"
+    android:layout_marginEnd="@dimen/card_margin"
+    android:layout_marginTop="@dimen/card_margin_vertical"
+    android:layout_marginBottom="@dimen/card_margin_vertical"
+    app:cardCornerRadius="@dimen/card_corner_radius_large"
+    app:cardBackgroundColor="@color/card_background"
+    app:cardElevation="@dimen/card_elevation_large"
+    app:strokeWidth="@dimen/card_stroke_width"
+    app:strokeColor="@color/text_secondary"
+    android:clickable="false"
+    android:focusable="false">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/layout_padding_content">
+
+        <TextView
+            android:id="@+id/tvTaskName"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <View
+            android:id="@+id/divider"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="@dimen/divider_height"
+            android:background="@color/primary_color"
+            android:alpha="0.3"
+            app:layout_constraintTop_toBottomOf="@id/tvTaskName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/divider_margin_vertical"
+            android:layout_marginBottom="@dimen/divider_margin_vertical" />
+
+        <TextView
+            android:id="@+id/tvDueDateTime"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/text_size_small"
+            android:textColor="@color/text_secondary"
+            android:drawableStart="@android:drawable/ic_menu_recent_history"
+            android:drawablePadding="@dimen/drawable_padding_small"
+            android:gravity="start|center_vertical"
+            app:layout_constraintTop_toBottomOf="@id/divider"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTaskId"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/text_size_extra_small"
+            android:textColor="@color/text_secondary"
+            android:drawableStart="@android:drawable/ic_menu_info_details"
+            android:drawablePadding="@dimen/drawable_padding_small"
+            android:gravity="start|center_vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvDueDateTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnEdit"
+            app:layout_constraintBottom_toBottomOf="@id/btnEdit"
+            android:layout_marginTop="@dimen/layout_margin_medium"
+            android:layout_marginEnd="@dimen/layout_margin_large" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/button_height_edit"
+            android:text="@string/edit_task_button"
+            android:textSize="@dimen/text_size_extra_small"
+            android:textColor="@color/button_text"
+            android:backgroundTint="@color/primary_color"
+            android:paddingStart="@dimen/button_padding_horizontal"
+            android:paddingEnd="@dimen/button_padding_horizontal"
+            android:paddingTop="@dimen/button_padding_vertical"
+            android:paddingBottom="@dimen/button_padding_vertical"
+            android:minWidth="@dimen/button_min_width"
+            android:maxWidth="@dimen/button_max_width"
+            android:maxLines="1"
+            android:singleLine="true"
+            app:layout_constraintTop_toBottomOf="@id/tvDueDateTime"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginTop="@dimen/layout_margin_medium"
+            android:layout_marginEnd="@dimen/layout_margin_large"
+            android:elevation="@dimen/elevation_small" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
+

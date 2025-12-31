@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    android:fillViewport="true"
+    tools:context=".presentation.AddTaskActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/layout_padding">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_task_title"
+            style="@style/TitleTextStyle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_medium" />
+
+        <TextView
+            android:id="@+id/tvTaskIdLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/task_id_label"
+            style="@style/BodyTextStyle"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="@dimen/spacing_large" />
+
+        <EditText
+            android:id="@+id/etTaskId"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="@dimen/input_height"
+            android:hint="@string/task_id_hint"
+            android:inputType="text"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:backgroundTint="@color/primary_color"
+            android:padding="@dimen/input_padding"
+            app:layout_constraintTop_toBottomOf="@id/tvTaskIdLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_small" />
+
+        <TextView
+            android:id="@+id/tvTaskNameLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/task_name_label"
+            style="@style/BodyTextStyle"
+            app:layout_constraintTop_toBottomOf="@id/etTaskId"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="@dimen/spacing_medium" />
+
+        <EditText
+            android:id="@+id/etTaskName"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="@dimen/input_height"
+            android:hint="@string/task_name_hint"
+            android:inputType="text"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:backgroundTint="@color/primary_color"
+            android:padding="@dimen/input_padding"
+            app:layout_constraintTop_toBottomOf="@id/tvTaskNameLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_small" />
+
+        <!-- Buttons with white background and black text -->
+        <Button
+            android:id="@+id/btnVoiceInput"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/voice_input_button"
+            android:textColor="@color/background_color"
+            android:background="@color/text_primary"
+            android:textSize="@dimen/button_text_size"
+            app:layout_constraintTop_toBottomOf="@id/etTaskName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_medium" />
+
+        <TextView
+            android:id="@+id/tvDueDateLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/due_date_label"
+            style="@style/BodyTextStyle"
+            app:layout_constraintTop_toBottomOf="@id/btnVoiceInput"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="@dimen/spacing_medium" />
+
+        <TextView
+            android:id="@+id/tvDueDate"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="wrap_content"
+            android:text=""
+            style="@style/BodyTextStyle"
+            android:padding="@dimen/input_padding"
+            app:layout_constraintTop_toBottomOf="@id/tvDueDateLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_small" />
+
+        <Button
+            android:id="@+id/btnSelectDate"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/select_date_button"
+            android:textColor="@color/background_color"
+            android:background="@color/text_primary"
+            android:textSize="@dimen/button_text_size"
+            app:layout_constraintTop_toBottomOf="@id/tvDueDate"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_small" />
+
+        <TextView
+            android:id="@+id/tvDueTimeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/due_time_label"
+            style="@style/BodyTextStyle"
+            app:layout_constraintTop_toBottomOf="@id/btnSelectDate"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="@dimen/spacing_medium" />
+
+        <TextView
+            android:id="@+id/tvDueTime"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="wrap_content"
+            android:text=""
+            style="@style/BodyTextStyle"
+            android:padding="@dimen/input_padding"
+            app:layout_constraintTop_toBottomOf="@id/tvDueTimeLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_small" />
+
+        <Button
+            android:id="@+id/btnSelectTime"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/select_time_button"
+            android:textColor="@color/background_color"
+            android:background="@color/text_primary"
+            android:textSize="@dimen/button_text_size"
+            app:layout_constraintTop_toBottomOf="@id/tvDueTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_small" />
+
+        <Button
+            android:id="@+id/btnSaveTask"
+            android:layout_width="@dimen/layout_margin_0"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/save_task_button"
+            android:textColor="@color/background_color"
+            android:background="@color/text_primary"
+            android:textSize="@dimen/button_text_size"
+            app:layout_constraintTop_toBottomOf="@id/btnSelectTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="@dimen/spacing_large" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

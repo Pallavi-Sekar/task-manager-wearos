@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    android:padding="@dimen/layout_padding"
+    tools:context=".presentation.MainActivity">
+
+    <Button
+        android:id="@+id/btnAddTask"
+        android:layout_width="@dimen/button_width_main"
+        android:layout_height="@dimen/button_height_main"
+        android:background="@color/white"
+        android:text="@string/add_task_button"
+        android:textColor="@color/black"
+        android:textSize="@dimen/button_text_size"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnListTasks"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.4"
+        android:layout_margin="@dimen/button_margin" />
+
+    <Button
+        android:id="@+id/btnListTasks"
+        android:layout_width="@dimen/button_width_main"
+        android:layout_height="@dimen/button_height_main"
+        android:background="@color/white"
+        android:text="@string/list_tasks_button"
+        android:textColor="@color/black"
+        android:textSize="@dimen/button_text_size"
+        app:layout_constraintTop_toBottomOf="@id/btnAddTask"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.1"
+        android:layout_margin="@dimen/button_margin" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
